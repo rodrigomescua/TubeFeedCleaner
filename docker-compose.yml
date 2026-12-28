@@ -8,7 +8,7 @@ services:
       - "127.0.0.1:8080:8080"
     volumes:
       - ./data:/app/data
-      - ./browser-profile:/data/chrome
+      - ./browser-profile/cleaner-profile:/data/chrome/cleaner-profile
     environment:
       TZ: America/Sao_Paulo
       PORT: 8080
