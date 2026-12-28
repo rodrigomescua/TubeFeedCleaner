@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.1](https://github.com/rodrigomescua/TubeFeedCleaner/compare/v1.0.0...v1.0.1) (2026-12-28)
+
+
+### Bug Fixes
+
+* **docker:** mount only the Chromium profile directory ([a8d2b15](https://github.com/rodrigomescua/TubeFeedCleaner/commit/a8d2b1554268433bcd593e79f5416b419010d7a7))
+
 ## 1.0.0 (2026-11-10)
 
 
